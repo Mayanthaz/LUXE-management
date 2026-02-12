@@ -1,0 +1,31 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+
+# Backend
+backend/target/
+backend/.apt_generated
+backend/.classpath
+backend/.factorypath
+backend/.project
+backend/.settings
+backend/.springBeans
+backend/.sts4-cache
+backend/backend_log.txt
+
+# Python/Environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+bot.log
+python-installer.exe
+
+# OS/Editors
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.log
